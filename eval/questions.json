@@ -1,0 +1,12 @@
+[
+  {"q": "What should I do if I miss a dose of warfarin?", "expected": ["warfarin:dosage_and_administration"]},
+  {"q": "Can I take ibuprofen with blood thinners?", "expected": ["ibuprofen:drug_interactions", "ibuprofen:warnings", "warfarin:drug_interactions"]},
+  {"q": "What are the side effects of Lipitor?", "expected": ["atorvastatin:adverse_reactions"]},
+  {"q": "Can someone with kidney disease take metformin?", "expected": ["metformin:contraindications", "metformin:warnings_and_cautions", "metformin:use_in_specific_populations", "metformin:dosage_and_administration", "metformin:boxed_warning"]},
+  {"q": "Is lisinopril safe during pregnancy?", "expected": ["lisinopril:boxed_warning", "lisinopril:warnings_and_cautions", "lisinopril:use_in_specific_populations"]},
+  {"q": "What happens if someone takes too much sertraline?", "expected": ["sertraline:overdosage"]},
+  {"q": "What is the starting dose of amlodipine?", "expected": ["amlodipine:dosage_and_administration"]},
+  {"q": "Can I take amoxicillin if I am allergic to penicillin?", "expected": ["amoxicillin:contraindications", "amoxicillin:warnings_and_cautions", "amoxicillin:warnings"]},
+  {"q": "When in the day should levothyroxine be taken?", "expected": ["levothyroxine:dosage_and_administration"]},
+  {"q": "Can long-term omeprazole use affect bones?", "expected": ["omeprazole:warnings_and_cautions"]}
+]
