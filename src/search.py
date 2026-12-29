@@ -1,20 +1,45 @@
 import json
+import re
 from pathlib import Path
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
+from rank_bm25 import BM25Okapi
+from sentence_transformers import CrossEncoder, SentenceTransformer
+
+
+def tokenize(text):
+    return re.findall(r"[a-z0-9]+", text.lower())
+
 
 chunks = json.loads(Path("data/chunks.json").read_text(encoding="utf-8"))
 embeddings = np.load("data/embeddings.npy")
 model = SentenceTransformer("BAAI/bge-small-en-v1.5")
+bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks])
+reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
 
-# This model expects the instruction on questions, not on documents
 PREFIX = "Represent this sentence for searching relevant passages: "
 
 
-def search(question, k=5):
+def search(question, k=5, mode="dense"):
+    if mode == "rerank":
+        candidates = [c for _, c in search(question, 20, "dense")]
+        scores = reranker.predict([(question, c["text"]) for c in candidates])
+        order = np.argsort(scores)[::-1][:k]
+        return [(float(scores[i]), candidates[i]) for i in order]
     query = model.encode(PREFIX + question, normalize_embeddings=True)
-    scores = embeddings @ query  # cosine similarity, as vectors are normalized
+    dense = embeddings @ query
+    keyword = bm25.get_scores(tokenize(question))
+
+    if mode == "dense":
+        scores = dense
+    elif mode == "bm25":
+        scores = keyword
+    else:  # hybrid: reciprocal rank fusion
+        scores = np.zeros(len(chunks))
+        for ranking in (dense, keyword):
+            for rank, i in enumerate(np.argsort(ranking)[::-1], start=1):
+                scores[i] += 1 / (60 + rank)
+
     top = np.argsort(scores)[::-1][:k]
     return [(float(scores[i]), chunks[i]) for i in top]
 

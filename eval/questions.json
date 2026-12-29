@@ -8,5 +8,15 @@
   {"q": "What is the starting dose of amlodipine?", "expected": ["amlodipine:dosage_and_administration"]},
   {"q": "Can I take amoxicillin if I am allergic to penicillin?", "expected": ["amoxicillin:contraindications", "amoxicillin:warnings_and_cautions", "amoxicillin:warnings"]},
   {"q": "When in the day should levothyroxine be taken?", "expected": ["levothyroxine:dosage_and_administration"]},
-  {"q": "Can long-term omeprazole use affect bones?", "expected": ["omeprazole:warnings_and_cautions"]}
+  {"q": "Can long-term omeprazole use affect bones?", "expected": ["omeprazole:warnings_and_cautions"]},
+  {"q": "I forgot my blood thinner tablet yesterday, should I take two today?", "expected": ["warfarin:dosage_and_administration"]},
+  {"q": "Which vegetables should I be careful with on Coumadin?", "expected": ["warfarin:drug_interactions"]},
+  {"q": "Can Glucophage cause lactic acidosis?", "expected": ["metformin:boxed_warning", "metformin:warnings_and_cautions", "metformin:adverse_reactions"]},
+  {"q": "My muscles hurt since starting my cholesterol pill, is that serious?", "expected": ["atorvastatin:warnings_and_cautions", "atorvastatin:adverse_reactions"]},
+  {"q": "My lips swelled after taking lisinopril, what does it mean?", "expected": ["lisinopril:warnings_and_cautions", "lisinopril:contraindications", "lisinopril:adverse_reactions"]},
+  {"q": "Can I take sertraline with an MAOI?", "expected": ["sertraline:contraindications", "sertraline:drug_interactions", "sertraline:warnings_and_cautions"]},
+  {"q": "Does Norvasc cause swollen ankles?", "expected": ["amlodipine:adverse_reactions"]},
+  {"q": "Can I take my thyroid tablet with calcium or iron?", "expected": ["levothyroxine:drug_interactions", "levothyroxine:dosage_and_administration"]},
+  {"q": "Is Prilosec linked to low magnesium?", "expected": ["omeprazole:warnings_and_cautions", "omeprazole:adverse_reactions"]},
+  {"q": "Can I take Advil around the time of heart bypass surgery?", "expected": ["ibuprofen:contraindications", "ibuprofen:boxed_warning", "ibuprofen:warnings"]}
 ]
