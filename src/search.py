@@ -18,9 +18,31 @@ bm25 = BM25Okapi([tokenize(c["text"]) for c in chunks])
 reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
 
 PREFIX = "Represent this sentence for searching relevant passages: "
+BRANDS = {
+    "coumadin": "warfarin", "jantoven": "warfarin", "glucophage": "metformin",
+    "lipitor": "atorvastatin", "zestril": "lisinopril", "prinivil": "lisinopril",
+    "amoxil": "amoxicillin", "prilosec": "omeprazole", "synthroid": "levothyroxine",
+    "zoloft": "sertraline", "norvasc": "amlodipine", "advil": "ibuprofen",
+    "motrin": "ibuprofen",
+}
+DRUGS = {c["drug"] for c in chunks}
 
+
+def prepare(question):
+    """Add generic names for brands, and list the drugs the question names."""
+    words = set(tokenize(question))
+    for brand, generic in BRANDS.items():
+        if brand in words and generic not in tokenize(question):
+            question += f" ({generic})"
+    if re.search(r"blood[- ]thinner", question, re.I) and "anticoagulant" not in question.lower():
+        if DRUGS & set(tokenize(question)):  # another drug is named too
+            question += " (anticoagulants such as warfarin)"
+        else:
+            question += " (anticoagulants)"        
+    return question, DRUGS & set(tokenize(question))
 
 def search(question, k=5, mode="dense"):
+    question, drugs = prepare(question)
     if mode == "rerank":
         candidates = [c for _, c in search(question, 20, "dense")]
         scores = reranker.predict([(question, c["text"]) for c in candidates])
@@ -39,7 +61,9 @@ def search(question, k=5, mode="dense"):
         for ranking in (dense, keyword):
             for rank, i in enumerate(np.argsort(ranking)[::-1], start=1):
                 scores[i] += 1 / (60 + rank)
-
+    if drugs:
+        allowed = np.array([c["drug"] in drugs for c in chunks])
+        scores = np.where(allowed, scores, -np.inf)
     top = np.argsort(scores)[::-1][:k]
     return [(float(scores[i]), chunks[i]) for i in top]
 
