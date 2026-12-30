@@ -4,3 +4,5 @@ sentence-transformers
 rank-bm25
 ollama
 beautifulsoup4
+fastapi
+uvicorn
