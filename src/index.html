@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drug Information Assistant</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; }
+    input { width: 75%; padding: 10px; font-size: 16px; }
+    button { padding: 10px 18px; font-size: 16px; }
+    #answer { white-space: pre-wrap; margin-top: 20px; }
+    details { margin-top: 8px; }
+    small { color: #a33; display: block; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Drug Information Assistant</h1>
+  <p>Answers come only from FDA labels for: warfarin, metformin, atorvastatin, lisinopril,
+     amoxicillin, omeprazole, levothyroxine, sertraline, amlodipine and ibuprofen.</p>
+
+  <form id="form">
+    <input id="question" placeholder="Ask about one of these drugs" minlength="3" maxlength="500" required>
+    <button id="button">Ask</button>
+  </form>
+
+  <div id="answer"></div>
+  <div id="sources"></div>
+  <small id="note">Not medical advice.</small>
+
+  <script>
+    const $ = id => document.getElementById(id);
+
+    $("form").addEventListener("submit", async event => {
+      event.preventDefault();
+      $("button").disabled = true;
+      $("answer").textContent = "Thinking... this can take a while on a CPU.";
+      $("sources").replaceChildren();
+      try {
+        const response = await fetch("/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ question: $("question").value })
+        });
+        if (!response.ok) throw new Error("Server error " + response.status);
+        const data = await response.json();
+        $("answer").textContent = data.answer;
+        $("note").textContent = data.disclaimer;
+        for (const s of data.sources) {
+          const box = document.createElement("details");
+          const title = document.createElement("summary");
+          const text = document.createElement("p");
+          title.textContent = `[${s.n}] ${s.drug} - ${s.section.replaceAll("_", " ")}`;
+          text.textContent = s.text;
+          box.append(title, text);
+          $("sources").append(box);
+        }
+      } catch (error) {
+        $("answer").textContent = "Something went wrong: " + error.message;
+      } finally {
+        $("button").disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

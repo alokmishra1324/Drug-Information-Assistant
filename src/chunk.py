@@ -12,7 +12,7 @@ NUMBER_RUN = r"(?:\b\d+(?:\.\d+)?\s+){3,}\d+(?:\.\d+)?"  # 4 or more numbers in 
 
 def table_rows(html):
     """Turn each row of a side-effect table into a sentence with column names."""
-    header, sentences = None, []
+    header, group, sentences = None, "", []
     for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
         cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
         if header is None:
@@ -20,12 +20,19 @@ def table_rows(html):
                 header = cells
             continue
         if len(cells) == len(header) and any(re.search(r"\d", c) for c in cells[1:]):
+            # A row holding only patient counts is a heading such as "Men only"
+            if all(re.fullmatch(r"\(?\s*[Nn]\s*=\s*[\d,]+\s*\)?|", c) for c in cells[1:]):
+                group = cells[0]
+                continue
+            effect = re.sub(r"\s*\(\d\)$", "", cells[0])  # drop footnote markers
+            if group:
+                effect = f"{effect} ({group.lower()})"
             values = []
             for name, value in zip(header[1:], cells[1:]):
                 unit = "%" if "%" in name and value[-1:].isdigit() else ""
                 name = re.sub(r"%|\(\s*\)|\(?[Nn]\s*=\s*[\d,]+\)?", "", name).strip()
                 values.append(f"{name} {value}{unit}")
-            sentences.append(f"{cells[0]}: {', '.join(values)}.")
+            sentences.append(f"{effect}: {', '.join(values)}.")
     return sentences
 
 def split_subsections(text):

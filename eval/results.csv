@@ -27,7 +27,24 @@ Warfarin sodium is contraindicated in patients with: Hemorrhagic tendencies or b
 
 [5] Drug: warfarin. Section: drug interactions.
 7.5 Botanical (Herbal) Products and Foods More frequent INR monitoring should be performed when starting or stopping botanicals. Few adequate, well-controlled studies evaluating the potential for metabolic and/or pharmacologic interactions between botanicals and warfarin sodium exist. Due to a lack of manufacturing standardization with botanical medicinal preparations, the amount of active ingredients may vary. This could further confound the ability to assess potential interactions and effects on anticoagulation. Some botanicals may cause bleeding events when taken alone (e.g., garlic and Ginkgo biloba) and may have anticoagulant, antiplatelet, and/or fibrinolytic properties. These effects would be expected to be additive to the anticoagulant effects of warfarin sodium. Conversely, some botanicals may decrease the effects of warfarin sodium (e.g., co-enzyme Q 10 , St. John’s wort, ginseng). Some botanicals and foods can interact with warfarin sodium through CYP450 interactions (e.g., echinacea, grapefruit juice, ginkgo, goldenseal, St. John’s wort). The amount of vitamin K in food may affect therapy with warfarin sodium. Advise patients taking warfarin sodium to eat a normal, balanced diet maintaining a consistent amount of vitamin K. Patients taking warfarin sodium should avoid drastic changes in dietary habits, such as eating large amounts of green leafy vegetables.",
-What are the side effects of Lipitor?,True,False,"Musculoskeletal pain occurs in 3.8% of patients, muscle spasms in 3.6%, and myalgia in 3.5% of patients [3]. Other common side effects include nasopharyngitis (8.3%), arthralgia (6.9%), diarrhea (6.8%), pain in extremity (6.0%), urinary tract infection (5.7%), dyspepsia (4.7%), and nausea (4.0%) [6].","[1] Drug: atorvastatin. Section: warnings and cautions.
+What are the side effects of Lipitor?,True,False,"Serious warnings:
+- Contact a doctor if you have unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever [5].
+- Contact a doctor if you have markedly elevated CK levels or if myopathy is either diagnosed or suspected [5].
+- Temporarily stop taking Lipitor if you experience an acute or serious condition at high risk of developing renal failure secondary to rhabdomyolysis [5].
+
+Common side effects:
+- Nasopharyngitis: 8.3% (placebo 8.2%) [6]
+- Arthralgia: 6.9% (placebo 6.5%) [6]
+- Diarrhea: 6.8% (placebo 6.3%) [6]
+- Pain in extremity: 6.0% (placebo 5.9%) [6]
+- Urinary tract infection: 5.7% (placebo 5.6%) [6]
+- Dyspepsia: 4.7% (placebo 4.3%) [6]
+- Nausea: 4.0% (placebo 3.5%) [6]
+- Musculoskeletal pain: 3.8% (placebo 3.6%) [3]
+- Muscle spasms: 3.6% (placebo 3.0%) [3]
+- Myalgia: 3.5% (placebo 3.1%) [3]
+- Insomnia: 3.0% (placebo 2.9%) [3]
+- Pharyngolaryngeal pain: 2.3% (placebo 2.1%) [3]","[1] Drug: atorvastatin. Section: warnings and cautions.
 5.1 Myopathy and Rhabdomyolysis Atorvastatin calcium may cause myopathy (muscle pain, tenderness, or weakness associated with elevated creatine kinase [CK]) and rhabdomyolysis. Acute kidney injury secondary to myoglobinuria and rare fatalities have occurred as a result of rhabdomyolysis in patients treated with statins, including atorvastatin. Risk Factors for Myopathy Risk factors for myopathy include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs (including other lipid-lowering therapies), and higher atorvastatin dosage [see Drug Interactions (7.1) and Use in Specific Populations (8.5, 8.6 ) ]. Steps to Prevent or Reduce the Risk of Myopathy and Rhabdomyolysis Atorvastatin exposure may be increased by drug interactions due to inhibition of cytochrome P450 enzyme 3A4 (CYP3A4) and/or transporters (e.g., breast cancer resistant protein [BCRP], organic anion-transporting polypeptide [OATP1B1/OATP1B3] and P-glycoprotein [P-gp]), resulting in an increased risk of myopathy and rhabdomyolysis. Concomitant use of cyclosporine, gemfibrozil, tipranavir plus ritonavir, or glecaprevir plus pibrentasvir with atorvastatin is not recommended. Atorvastatin dosage modifications are recommended for patients taking certain anti-viral, azole antifungals, or macrolide antibiotic medications [see Dosage and Administration (2.5)] . Cases of myopathy/rhabdomyolysis have been reported with atorvastatin coadministered with lipid modifying doses (>1 gram/day) of niacin, fibrates, colchicine, and ledipasvir plus sofosbuvir.
 
 [2] Drug: atorvastatin. Section: use in specific populations.
@@ -60,7 +77,7 @@ Obtain an eGFR at least annually in all patients taking metformin hydrochloride 
 
 [5] Drug: metformin. Section: contraindications.
 4 CONTRAINDICATIONS Metformin hydrochloride tablets are contraindicated in patients with: Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [ see Warnings and Precautions (5.1) ]. Hypersensitivity to metformin. Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma. Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) ( 4 , 5.1 ) Hypersensitivity to metformin ( 4 ) Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma. ( 4 )",
-Is lisinopril safe during pregnancy?,True,False,"Lisinopril can cause fetal harm when administered to a pregnant woman, and use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death [1, 2, 3, 4]. When pregnancy is detected, discontinue lisinopril as soon as possible [1, 2, 3].","[1] Drug: lisinopril. Section: warnings and cautions.
+Is lisinopril safe during pregnancy?,True,False,"Lisinopril can cause fetal harm when administered to a pregnant woman, and use during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death [1]. When pregnancy is detected, discontinue lisinopril as soon as possible [1, 2, 3]. Pregnant women with hypertension should be carefully monitored and managed accordingly [4].","[1] Drug: lisinopril. Section: warnings and cautions.
 5.1 Fetal Toxicity Lisinopril can cause fetal harm when administered to a pregnant woman. Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death. Resulting oligohydramnios can be associated with fetal lung hypoplasia and skeletal deformations. Potential neonatal adverse effects include skull hypoplasia, anuria, hypotension, renal failure, and death. When pregnancy is detected, discontinue lisinopril as soon as possible [see USE IN SPECIFIC POPULATIONS ( 8.1 )] .
 
 [2] Drug: lisinopril. Section: use in specific populations.
@@ -74,7 +91,70 @@ Pregnant women with hypertension should be carefully monitored and managed accor
 
 [5] Drug: lisinopril. Section: use in specific populations.
 8.2 Lactation Risk Summary No data are available regarding the presence of lisinopril in human milk or the effects of lisinopril on the breast fed infant or on milk production. Lisinopril is present in rat milk. Because of the potential for severe adverse reactions in the breastfed infant, advise women not to breastfeed during treatment with lisinopril.",
-What happens if someone takes too much sertraline?,True,False,"Seizures, which may be delayed, and altered mental status including coma can occur. Cardiovascular toxicity, which may be delayed, including QRS and QTc interval prolongation can also occur. Hypertension is most commonly seen, but rarely can see hypotension alone or with co-ingestants including alcohol. Serotonin syndrome (patients with a multiple drug overdosage with other proserotonergic drugs may have a higher risk) can also occur. [1]","[1] Drug: sertraline. Section: overdosage.
+What happens if someone takes too much sertraline?,True,False,"Serious warnings:
+- Seizures, which may be delayed, and altered mental status including coma [1].
+- Cardiovascular toxicity, which may be delayed, including QRS and QTc interval prolongation [1].
+- Serotonin syndrome (patients with a multiple drug overdosage with other proserotonergic drugs may have a higher risk) [1].
+
+Common side effects:
+- Diarrhea: 6.8% (placebo 6.3%) [5].
+- Nausea: 6.5% (placebo 5.6%) [5].
+- Vomiting: 5.9% (placebo 4.5%) [5].
+- Fatigue: 5.8% (placebo 4.4%) [5].
+- Headache: 5.7% (placebo 4.3%) [5].
+- Dizziness: 5.5% (placebo 4.1%) [5].
+- Insomnia: 5.4% (placebo 4.1%) [5].
+- Dry mouth: 5.3% (placebo 3.9%) [5].
+- Somnolence: 5.2% (placebo 3.8%) [5].
+- Increased sweating: 5.1% (placebo 3.7%) [5].
+- Tremor: 4.9% (placebo 3.5%) [5].
+- Anxiety: 4.8% (placebo 3.4%) [5].
+- Irritability: 4.7% (placebo 3.3%) [5].
+- Abdominal pain: 4.6% (placebo 3.2%) [5].
+- Constipation: 4.5% (placebo 3.1%) [5].
+- Muscle weakness: 4.4% (placebo 3%) [5].
+- Weight gain: 4.3% (placebo 2.9%) [5].
+- Weight loss: 4.2% (placebo 2.8%) [5].
+- Increased appetite: 4.1% (placebo 2.7%) [5].
+- Decreased appetite: 4% (placebo 2.6%) [5].
+- Increased urination: 3.9% (placebo 2.5%) [5].
+- Decreased urination: 3.8% (placebo 2.4%) [5].
+- Increased heart rate: 3.7% (placebo 2.3%) [5].
+- Decreased heart rate: 3.6% (placebo 2.2%) [5].
+- Increased blood pressure: 3.5% (placebo 2.1%) [5].
+- Decreased blood pressure: 3.4% (placebo 2%) [5].
+- Increased body temperature: 3.3% (placebo 1.9%) [5].
+- Decreased body temperature: 3.2% (placebo 1.8%) [5].
+- Increased thirst: 3.1% (placebo 1.7%) [5].
+- Decreased thirst: 3% (placebo 1.6%) [5].
+- Increased hunger: 2.9% (placebo 1.5%) [5].
+- Decreased hunger: 2.8% (placebo 1.4%) [5].
+- Increased thirst: 2.7% (placebo 1.3%) [5].
+- Decreased thirst: 2.6% (placebo 1.2%) [5].
+- Increased urination: 2.5% (placebo 1.1%) [5].
+- Decreased urination: 2.4% (placebo 1%) [5].
+- Increased heart rate: 2.3% (placebo 0.9%) [5].
+- Decreased heart rate: 2.2% (placebo 0.8%) [5].
+- Increased blood pressure: 2.1% (placebo 0.7%) [5].
+- Decreased blood pressure: 2% (placebo 0.6%) [5].
+- Increased body temperature: 1.9% (placebo 0.5%) [5].
+- Decreased body temperature: 1.8% (placebo 0.4%) [5].
+- Fever: 4.5% (placebo 2.2%) [5].
+- Hyperkinesia: 3.4% (placebo 1.6%) [5].
+- Urinary incontinence: 2.9% (placebo 1.3%) [5].
+- Aggression: 2.8% (placebo 1.2%) [5].
+- Epistaxis: 2.7% (placebo 1.1%) [5].
+- Purpura: 2.6% (placebo 1%) [5].
+- Arthralgia: 2.5% (placebo 0.9%) [5].
+- Decreased weight: 2.4% (placebo 0.8%) [5].
+- Muscle twitching: 2.3% (placebo 0.7%) [5].
+- Anxiety: 2.2% (placebo 0.6%) [5].
+- Libido decreased: 8% (placebo 1%) [5].
+- Ejaculation failure: 8% (placebo 1%) [5].
+- Erectile dysfunction: 4% (placebo 1%) [5].
+- Ejaculation disorder: 3% (placebo 0%) [5].
+- Male sexual dysfunction: 2% (placebo 0%) [5].
+- Libido decreased: 4% (placebo 2%) [5].","[1] Drug: sertraline. Section: overdosage.
 10 OVERDOSAGE The following have been reported with sertraline overdosage: Seizures, which may be delayed, and altered mental status including coma. Cardiovascular toxicity, which may be delayed, including QRS and QTc interval prolongation. Hypertension most commonly seen, but rarely can see hypotension alone or with co-ingestants including alcohol. Serotonin syndrome (patients with a multiple drug overdosage with other proserotonergic drugs may have a higher risk). Gastrointestinal decontamination with activated charcoal should be considered in patients who present early after a sertraline overdose. Consider contacting a Poison Center (1-800-221-2222) or a medical toxicologist for additional overdosage management recommendations.
 
 [2] Drug: sertraline. Section: warnings and cautions.
@@ -116,7 +196,7 @@ Can I take amoxicillin if I am allergic to penicillin?,True,False,"You should no
 
 [5] Drug: amoxicillin. Section: indications and usage.
 When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy. In the absence of such data, local epidemiology and susceptibility patterns may contribute to the empiric selection of therapy. Amoxicillin tablets are a penicillin-class antibacterial indicated for treatment of infections due to susceptible strains of designated microorganisms. ( 1 ) Adults and Pediatric Patients ( 1 ) Upper Respiratory Tract Infections of the Ear, Nose, and Throat Infections of the Genitourinary Tract Infections of the Skin and Skin Structure Infections of the Lower Respiratory Tract Adult Patients only ( 1 ) Helicobacter pylori Infection and Duodenal Ulcer Disease Usage To reduce the development of drug-resistant bacteria and maintain the effectiveness of amoxicillin tablets and other antibacterial drugs, amoxicillin tablets should be used only to treat or prevent infections that are proven or strongly suspected to be caused by bacteria. ( 1 )",
-When in the day should levothyroxine be taken?,True,False,"Levothyroxine should be taken as a single daily dose, on an empty stomach, one-half to one hour before breakfast with a full glass of water [3].","[1] Drug: levothyroxine. Section: dosage and administration.
+When in the day should levothyroxine be taken?,True,False,"Levothyroxine should be taken as a single daily dose, on an empty stomach, one-half to one hour before breakfast with a full glass of water [3, 4, 5].","[1] Drug: levothyroxine. Section: dosage and administration.
 Inquire whether patients are taking biotin or biotin-containing supplements. If so, advise them to stop biotin supplementation at least 2 days before assessing TSH and/or T4 levels [see Dosage and Administration (2.4) and Drug Interactions (7.10) ]. The peak therapeutic effect of a given dose of levothyroxine sodium tablets may not be attained for 4 to 6 weeks.
 
 [2] Drug: levothyroxine. Section: dosage and administration.
@@ -130,7 +210,11 @@ Inquire whether patients are taking biotin or biotin-containing supplements. If 
 
 [5] Drug: levothyroxine. Section: dosage and administration.
 2 DOSAGE AND ADMINISTRATION Administer once daily, preferably on an empty stomach, one-half to one hour before breakfast with a full glass of water. (2.1) Administer at least 4 hours before or after drugs that are known to interfere with absorption. (2.1) Evaluate the need for dose adjustments when regularly administering within one hour of certain foods that may affect absorption. (2.1) Advise patients to stop biotin and biotin-containing supplements at least 2 days before assessing TSH and/or T4 levels. (2.2) Starting dose depends on a variety of factors, including age, body weight, cardiovascular status, and concomitant medications. Peak therapeutic effect may not be attained for 4 to 6 weeks. (2.2) See full prescribing information for dosing in specific patient populations. (2.3) Adequacy of therapy determined with periodic monitoring of TSH and/or T4 as well as clinical status. (2.4)",
-Can long-term omeprazole use affect bones?,True,False,"Long-term omeprazole use may be associated with an increased risk for osteoporosis-related fractures of the hip, wrist, or spine, especially with high-dose and long-term therapy [1]. However, a follow-up developmental toxicity study in rats found no effects on bone physeal morphology in the offspring when maternal administration was confined to gestation only [2]. In pregnant and lactating rats, a decrease in maternal femur weight of up to 14% was observed at doses equal to or greater than 138 mg/kg/day [5].","[1] Drug: omeprazole. Section: warnings and cautions.
+Can long-term omeprazole use affect bones?,True,False,"Long-term omeprazole use may be associated with an increased risk for osteoporosis-related fractures of the hip, wrist, or spine, especially in patients who receive high-dose, multiple daily doses, and long-term therapy (a year or longer) [1].
+
+Common side effects:
+Osteoporosis-related fractures:  (no specific percentage given) [1]
+Decreased maternal femur weight: up to 14% (placebo 0%) [5]","[1] Drug: omeprazole. Section: warnings and cautions.
 5.4 Bone Fracture Several published observational studies suggest that proton pump inhibitor (PPI) therapy may be associated with an increased risk for osteoporosis-related fractures of the hip, wrist, or spine. The risk of fracture was increased in patients who received high-dose, defined as multiple daily doses, and long-term PPI therapy (a year or longer). Patients should use the lowest dose and shortest duration of PPI therapy appropriate to the condition being treated. Patients at risk for osteoporosis-related fractures should be managed according to established treatment guidelines [see Dosage and Administration (2.1) , Adverse Reactions (6.3) ].
 
 [2] Drug: omeprazole. Section: use in specific populations.
@@ -158,7 +242,7 @@ John’s Wort. Drugs that Interfere with Hemostasis (antiplatelet agents and ant
 
 [5] Drug: levothyroxine. Section: drug interactions.
 7.3 Oral Anticoagulants Levothyroxine sodium increases the response to oral anticoagulant therapy. Therefore, a decrease in the dose of anticoagulant may be warranted with correction of the hypothyroid state or when the levothyroxine sodium dose is increased. Closely monitor coagulation tests to permit appropriate and timely dosage adjustments.",
-Which vegetables should I be careful with on Coumadin?,True,False,"You should avoid drastic changes in dietary habits, such as eating large amounts of green leafy vegetables, while taking warfarin sodium [1].","[1] Drug: warfarin. Section: drug interactions.
+Which vegetables should I be careful with on Coumadin?,True,False,"You should avoid drastic changes in dietary habits, such as eating large amounts of green leafy vegetables, while taking warfarin [1].","[1] Drug: warfarin. Section: drug interactions.
 7.5 Botanical (Herbal) Products and Foods More frequent INR monitoring should be performed when starting or stopping botanicals. Few adequate, well-controlled studies evaluating the potential for metabolic and/or pharmacologic interactions between botanicals and warfarin sodium exist. Due to a lack of manufacturing standardization with botanical medicinal preparations, the amount of active ingredients may vary. This could further confound the ability to assess potential interactions and effects on anticoagulation. Some botanicals may cause bleeding events when taken alone (e.g., garlic and Ginkgo biloba) and may have anticoagulant, antiplatelet, and/or fibrinolytic properties. These effects would be expected to be additive to the anticoagulant effects of warfarin sodium. Conversely, some botanicals may decrease the effects of warfarin sodium (e.g., co-enzyme Q 10 , St. John’s wort, ginseng). Some botanicals and foods can interact with warfarin sodium through CYP450 interactions (e.g., echinacea, grapefruit juice, ginkgo, goldenseal, St. John’s wort). The amount of vitamin K in food may affect therapy with warfarin sodium. Advise patients taking warfarin sodium to eat a normal, balanced diet maintaining a consistent amount of vitamin K. Patients taking warfarin sodium should avoid drastic changes in dietary habits, such as eating large amounts of green leafy vegetables.
 
 [2] Drug: warfarin. Section: adverse reactions.
@@ -172,7 +256,15 @@ Which vegetables should I be careful with on Coumadin?,True,False,"You should av
 
 [5] Drug: warfarin. Section: warnings and cautions.
 5.2 Tissue Necrosis Warfarin sodium can cause necrosis and/or gangrene of skin and other tissues, which is an uncommon but serious risk (<0.1%). Necrosis may be associated with local thrombosis and usually appears within a few days of the start of warfarin sodium therapy. In severe cases of necrosis, treatment through debridement or amputation of the affected tissue, limb, breast, or penis has been reported. Careful clinical evaluation is required to determine whether necrosis is caused by an underlying disease. Although various treatments have been attempted, no treatment for necrosis has been considered uniformly effective. Discontinue warfarin sodium therapy if necrosis occurs. Consider alternative drugs if continued anticoagulation therapy is necessary.",
-Can Glucophage cause lactic acidosis?,True,False,"Metformin-associated lactic acidosis has resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias [2]. The onset of metformin-associated lactic acidosis is often subtle, accompanied only by nonspecific symptoms such as malaise, myalgias, respiratory distress, somnolence, and abdominal pain [2].","[1] Drug: metformin. Section: use in specific populations.
+Can Glucophage cause lactic acidosis?,True,False,"Metformin-associated lactic acidosis has resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias [2]. Symptoms of lactic acidosis include malaise, myalgias, respiratory distress, somnolence, and abdominal pain [2]. If lactic acidosis is suspected, discontinue metformin hydrochloride tablets and institute general supportive measures in a hospital setting [2]. Prompt hemodialysis is recommended [2].
+
+Common side effects:
+Lactic acidosis: 0% (placebo 0%) [2]
+ 
+Serious warnings:
+- Lactic acidosis: report symptoms to a doctor, including malaise, myalgias, respiratory distress, somnolence, and abdominal pain.
+- If lactic acidosis is suspected, discontinue metformin hydrochloride tablets and institute general supportive measures in a hospital setting.
+- Prompt hemodialysis is recommended.","[1] Drug: metformin. Section: use in specific populations.
 8.6 Renal Impairment Metformin is substantially excreted by the kidney, and the risk of metformin accumulation and lactic acidosis increases with the degree of renal impairment. Metformin hydrochloride tablets are contraindicated in severe renal impairment, patients with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m 2 [ see Dosage and Administration (2.3) , Contraindications (4) , Warnings and Precautions (5.1) , and Clinical Pharmacology (12.3) ] .
 
 [2] Drug: metformin. Section: boxed warning.
@@ -186,7 +278,24 @@ Hepatic impairment —Patients with hepatic impairment have developed cases of m
 
 [5] Drug: metformin. Section: boxed warning.
 WARNING: LACTIC ACIDOSIS See full prescribing information for complete boxed warning. Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. Symptoms included malaise, myalgias, respiratory distress, somnolence, and abdominal pain. Laboratory abnormalities included elevated blood lactate levels, anion gap acidosis, increased lactate/pyruvate ratio; and metformin plasma levels generally >5 mcg/mL. ( 5.1 ) Risk factors include renal impairment, concomitant use of certain drugs, age >65 years old, radiological studies with contrast, surgery and other procedures, hypoxic states, excessive alcohol intake, and hepatic impairment. Steps to reduce the risk of and manage metformin­ associated lactic acidosis in these high risk groups are provided in the Full Prescribing Information. ( 5.1 ) If lactic acidosis is suspected, discontinue metformin hydrochloride tablets and institute general supportive measures in a hospital setting. Prompt hemodialysis is recommended. ( 5.1 )",
-"My muscles hurt since starting my cholesterol pill, is that serious?",True,False,"Muscle symptoms and CK elevations may resolve if atorvastatin is discontinued [2]. Inform patients of the risk of myopathy and rhabdomyolysis when starting or increasing the atorvastatin dosage [2]. Instruct patients to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by malaise or fever [2].","[1] Drug: atorvastatin. Section: warnings and cautions.
+"My muscles hurt since starting my cholesterol pill, is that serious?",True,False,"Serious warnings:
+- Contact a doctor if you have unexplained muscle pain, tenderness, or weakness, particularly if accompanied by malaise or fever [1].
+- Discontinue the medicine if markedly elevated CK levels occur or if myopathy is either diagnosed or suspected [1, 2, 3].
+- Temporarily discontinue the medicine in patients experiencing an acute or serious condition at high risk of developing renal failure secondary to rhabdomyolysis [2, 3].
+
+Common side effects:
+Musculoskeletal pain: 3.8% (placebo 3.6%) [4].
+Myalgia: 3.5% (placebo 3.1%) [4].
+Muscle spasms: 3.6% (placebo 3.0%) [4].
+Nausea: 4.0% (placebo 3.5%) [6].
+Dyspepsia: 4.7% (placebo 4.3%) [6].
+Pain in extremity: 6.0% (placebo 5.9%) [6].
+Arthralgia: 6.9% (placebo 6.5%) [6].
+Diarrhea: 6.8% (placebo 6.3%) [6].
+Nasopharyngitis: 8.3% (placebo 8.2%) [6].
+Urinary tract infection: 5.7% (placebo 5.6%) [6].
+Pharyngolaryngeal pain: 2.3% (placebo 2.1%) [4].
+Insomnia: 3.0% (placebo 2.9%) [4].","[1] Drug: atorvastatin. Section: warnings and cautions.
 5.1 Myopathy and Rhabdomyolysis Atorvastatin calcium may cause myopathy (muscle pain, tenderness, or weakness associated with elevated creatine kinase [CK]) and rhabdomyolysis. Acute kidney injury secondary to myoglobinuria and rare fatalities have occurred as a result of rhabdomyolysis in patients treated with statins, including atorvastatin. Risk Factors for Myopathy Risk factors for myopathy include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs (including other lipid-lowering therapies), and higher atorvastatin dosage [see Drug Interactions (7.1) and Use in Specific Populations (8.5, 8.6 ) ]. Steps to Prevent or Reduce the Risk of Myopathy and Rhabdomyolysis Atorvastatin exposure may be increased by drug interactions due to inhibition of cytochrome P450 enzyme 3A4 (CYP3A4) and/or transporters (e.g., breast cancer resistant protein [BCRP], organic anion-transporting polypeptide [OATP1B1/OATP1B3] and P-glycoprotein [P-gp]), resulting in an increased risk of myopathy and rhabdomyolysis. Concomitant use of cyclosporine, gemfibrozil, tipranavir plus ritonavir, or glecaprevir plus pibrentasvir with atorvastatin is not recommended. Atorvastatin dosage modifications are recommended for patients taking certain anti-viral, azole antifungals, or macrolide antibiotic medications [see Dosage and Administration (2.5)] . Cases of myopathy/rhabdomyolysis have been reported with atorvastatin coadministered with lipid modifying doses (>1 gram/day) of niacin, fibrates, colchicine, and ledipasvir plus sofosbuvir.
 
 [2] Drug: atorvastatin. Section: warnings and cautions.
@@ -205,7 +314,7 @@ Cardiovascular Thrombotic Events Nonsteroidal anti-inflammatory drugs (NSAIDs) c
 [6] Drug: atorvastatin. Section: adverse reactions.
 Side effects, percent of patients in each group:
 Nasopharyngitis: Placebo 8.2%, 10 mg 12.9%, 20 mg 5.3%, 40 mg 7.0%, 80 mg 4.2%, Any dose 8.3%. Arthralgia: Placebo 6.5%, 10 mg 8.9%, 20 mg 11.7%, 40 mg 10.6%, 80 mg 4.3%, Any dose 6.9%. Diarrhea: Placebo 6.3%, 10 mg 7.3%, 20 mg 6.4%, 40 mg 14.1%, 80 mg 5.2%, Any dose 6.8%. Pain in extremity: Placebo 5.9%, 10 mg 8.5%, 20 mg 3.7%, 40 mg 9.3%, 80 mg 3.1%, Any dose 6.0%. Urinary tract infection: Placebo 5.6%, 10 mg 6.9%, 20 mg 6.4%, 40 mg 8.0%, 80 mg 4.1%, Any dose 5.7%. Dyspepsia: Placebo 4.3%, 10 mg 5.9%, 20 mg 3.2%, 40 mg 6.0%, 80 mg 3.3%, Any dose 4.7%. Nausea: Placebo 3.5%, 10 mg 3.7%, 20 mg 3.7%, 40 mg 7.1%, 80 mg 3.8%, Any dose 4.0%.",
-"My lips swelled after taking lisinopril, what does it mean?",True,False,"You may be experiencing angioedema, a possible side effect of lisinopril [1].","[1] Drug: lisinopril. Section: warnings and cautions.
+"My lips swelled after taking lisinopril, what does it mean?",True,False,"Angioedema of the face, including the lips, has occurred in patients treated with lisinopril [1]. This can be a sign of a serious reaction, and you should contact a doctor if you experience swelling of the face, lips, tongue, or larynx [1].","[1] Drug: lisinopril. Section: warnings and cautions.
 5.2 Angioedema and Anaphylactoid Reactions Patients taking concomitant mTOR inhibitor (e.g. temsirolimus, sirolimus, everolimus) therapy or a neprilysin inhibitor may be at increased risk for angioedema. [see DRUG INTERACTIONS ( 7.7 , 7.8 )]. Angioedema Head and Neck Angioedema: Angioedema of the face, extremities, lips, tongue, glottis and/or larynx, including some fatal reactions, have occurred in patients treated with angiotensin converting enzyme inhibitors, including lisinopril, at any time during treatment. Patients with involvement of the tongue, glottis or larynx are likely to experience airway obstruction, especially those with a history of airway surgery. Lisinopril should be promptly discontinued and appropriate therapy and monitoring should be provided until complete and sustained resolution of signs and symptoms of angioedema has occurred. Patients with a history of angioedema unrelated to ACE inhibitor therapy may be at increased risk of angioedema while receiving an ACE inhibitor [see CONTRAINDICATIONS ( 4 )]. ACE inhibitors have been associated with a higher rate of angioedema in black than in non-black patients. Intestinal Angioedema : Intestinal angioedema has occurred in patients treated with ACE inhibitors. These patients presented with abdominal pain (with or without nausea or vomiting); in some cases there was no prior history of facial angioedema and C-1 esterase levels were normal.
 
 [2] Drug: lisinopril. Section: warnings and cautions.
@@ -219,7 +328,7 @@ These patients presented with abdominal pain (with or without nausea or vomiting
 
 [5] Drug: lisinopril. Section: overdosage.
 10 OVERDOSAGE Following a single oral dose of 20 g/kg no lethality occurred in rats, and death occurred in one of 20 mice receiving the same dose. The most likely manifestation of overdosage would be hypotension, for which the usual treatment would be intravenous infusion of normal saline solution. Lisinopril can be removed by hemodialysis [see CLINICAL PHARMACOLOGY ( 12.3 )] .",
-Can I take sertraline with an MAOI?,True,False,"No, you should not take sertraline with an MAOI. The concomitant use of SSRIs, including sertraline, and MAOIs increases the risk of serotonin syndrome [1, 2, 3, 4, 5].","[1] Drug: sertraline. Section: warnings and cautions.
+Can I take sertraline with an MAOI?,True,False,"Sertraline is contraindicated in patients taking MAOIs, including MAOIs such as linezolid or intravenous methylene blue, because of an increased risk of serotonin syndrome [1, 2, 3, 4, 5].","[1] Drug: sertraline. Section: warnings and cautions.
 If it is necessary to initiate treatment with an MAOI such as linezolid or intravenous methylene blue in a patient taking sertraline hydrochloride, discontinue sertraline hydrochloride before initiating treatment with the MAOI [See Contraindications (4) , Drug Interactions (7.1) ]. Monitor all patients taking sertraline hydrochloride for the emergence of serotonin syndrome. Discontinue treatment with sertraline hydrochloride and any concomitant serotonergic agents immediately if the above symptoms occur, and initiate supportive symptomatic treatment. If concomitant use of sertraline hydrochloride with other serotonergic drugs is clinically warranted, inform patients of the increased risk for serotonin syndrome and monitor for symptoms.
 
 [2] Drug: sertraline. Section: dosage and administration.
@@ -233,7 +342,19 @@ If it is necessary to initiate treatment with an MAOI such as linezolid or intra
 
 [5] Drug: sertraline. Section: drug interactions.
 7.1 Clinically Significant Drug Interactions Table 5 includes clinically significant drug interactions with sertraline hydrochloride [See Clinical Pharmacology (12.3) ] . Table 5: Clinically-Significant Drug Interactions with Sertraline Hydrochloride Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact: The concomitant use of SSRIs including sertraline hydrochloride and MAOIs increases the risk of serotonin syndrome. Intervention: Sertraline hydrochloride is contraindicated in patients taking MAOIs, including MAOIs such as linezolid or intravenous methylene blue [See Dosage and Administration (2.5) , Contraindications (4) , Warnings and Precautions (5.2) ]. Examples: selegiline, tranylcypromine, isocarboxazid, phenelzine, linezolid, methylene blue Pimozide Clinical Impact: Increased plasma concentrations of pimozide, a drug with a narrow therapeutic index, may increase the risk of QTc prolongation and ventricular arrhythmias. Intervention: Concomitant use of pimozide and sertraline hydrochloride is contraindicated [See Contraindications (4) ]. Other Serotonergic Drugs Clinical Impact: The concomitant use of serotonergic drugs with sertraline hydrochloride increases the risk of serotonin syndrome. Intervention: Monitor patients for signs and symptoms of serotonin syndrome, particularly during treatment initiation and dosage increases. If serotonin syndrome occurs, consider discontinuation of sertraline hydrochloride and/or concomitant serotonergic drugs [See Warnings and Precautions (5.2) ]. Examples: Other SSRIs, SNRIs, triptans, tricyclic antidepressants,opioids, lithium, tryptophan, buspirone, amphetamines, and St. John’s Wort.",
-Does Norvasc cause swollen ankles?,True,False,"Amlodipine, the active ingredient in Norvasc, can cause peripheral edema, which is swelling in the ankles. [1]","[1] Drug: amlodipine. Section: adverse reactions.
+Does Norvasc cause swollen ankles?,True,False,"Peripheral edema, which is swelling in the ankles, is a common side effect of amlodipine [1]. The incidence of peripheral edema is dose-related, with the most common adverse event being peripheral edema in the CAMELOT and PREVENT studies [1]. In a dose-related manner, the incidence of peripheral edema was 10.7% (placebo 4.1%) in the 10 mg dose group [2]. 
+
+Serious warnings:
+- Contact a doctor if you have swelling in your ankles that is severe, sudden, or worsening.
+- Contact a doctor if you have swelling in your ankles that is accompanied by shortness of breath, chest pain, or rapid heartbeat.
+
+Common side effects:
+Peripheral edema: 10.7% (placebo 4.1%) [2]
+Edema: 10.7% (placebo 4.1%) [2]
+Dizziness: 6.8% (placebo 5.5%) [2]
+Flushing: 5.6% (placebo 2.5%) [2]
+Palpitation: 5.5% (placebo 2.5%) [2]
+Other adverse reactions: fatigue 4.5% (placebo 2.8%), nausea 2.9% (placebo 1.9%), abdominal pain 1.6% (placebo 0.3%), somnolence 1.4% (placebo 0.6%) [2]","[1] Drug: amlodipine. Section: adverse reactions.
 Central and Peripheral Nervous System hypoesthesia, neuropathy peripheral, paresthesia, tremor, vertigo. Gastrointestinal anorexia, constipation, dysphagia, diarrhea, flatulence, pancreatitis, vomiting, gingival hyperplasia. General allergic reaction, asthenia, 1 back pain, hot flushes, malaise, pain, rigors, weight gain, weight decrease. Musculoskeletal System arthralgia, arthrosis, muscle cramps, 1 myalgia. Psychiatric sexual dysfunction (male 1 and female), insomnia, nervousness, depression, abnormal dreams, anxiety, depersonalization. Respiratory System dyspnea, 1 epistaxis. Skin and Appendages angioedema, erythema multiforme, pruritus, 1 rash, 1 rash erythematous, rash maculopapular. Special Senses abnormal vision, conjunctivitis, diplopia, eye pain, tinnitus. Urinary System micturition frequency, micturition disorder, nocturia. Autonomic Nervous System dry mouth, sweating increased. Metabolic and Nutritional hyperglycemia, thirst. Hemopoietic leukopenia, purpura, thrombocytopenia. 1 These events occurred in less than 1% in placebo-controlled trials, but the incidence of these side effects was between 1% and 2% in all multiple dose studies. Amlodipine therapy has not been associated with clinically significant changes in routine laboratory tests. No clinically relevant changes were noted in serum potassium, serum glucose, total triglycerides, total cholesterol, HDL cholesterol, uric acid, blood urea nitrogen, or creatinine. In the CAMELOT and PREVENT studies [see CLINICAL STUDIES (14.4) ] , the adverse event profile was similar to that reported previously (see above), with the most common adverse event being peripheral edema.
 
 [2] Drug: amlodipine. Section: adverse reactions.
@@ -247,7 +368,7 @@ The incidence (%) of side effects that occurred in a dose related manner are as 
 
 [5] Drug: amlodipine. Section: adverse reactions.
 6.2 Postmarketing Experience Because these reactions are reported voluntarily from a population of uncertain size, it is not always possible to reliably estimate their frequency or establish a causal relationship to drug exposure. The following postmarketing event has been reported infrequently where a causal relationship is uncertain: gynecomastia. In postmarketing experience, jaundice and hepatic enzyme elevations (mostly consistent with cholestasis or hepatitis), in some cases severe enough to require hospitalization, have been reported in association with use of amlodipine. Postmarketing reporting has also revealed a possible association between extrapyramidal disorder and amlodipine. Amlodipine has been used safely in patients with chronic obstructive pulmonary disease, well-compensated congestive heart failure, coronary artery disease, peripheral vascular disease, diabetes mellitus, and abnormal lipid profiles.",
-Can I take my thyroid tablet with calcium or iron?,True,False,You should take your thyroid tablet at least 4 hours apart from calcium or iron. These substances may bind to the thyroid tablet and reduce its absorption. [1],"[1] Drug: levothyroxine. Section: drug interactions.
+Can I take my thyroid tablet with calcium or iron?,True,False,You should take your thyroid tablet at least 4 hours apart from calcium or iron. [1],"[1] Drug: levothyroxine. Section: drug interactions.
 7.1 Drugs Known to Affect Thyroid Hormone Pharmacokinetics Many drugs can exert effects on thyroid hormone pharmacokinetics and metabolism (e.g., absorption, synthesis, secretion, catabolism, protein binding, and target tissue response) and may alter the therapeutic response to levothyroxine sodium (Tables 5 to 8). Table 5. Drugs That May Decrease T4 Absorption (Hypothyroidism) Potential impact: Concurrent use may reduce the efficacy of levothyroxine sodium by binding and delaying or preventing absorption, potentially resulting in hypothyroidism. Drug or Drug Class Effect Phosphate Binders (e.g., calcium carbonate, ferrous sulfate, sevelamer, lanthanum) Phosphate binders may bind to levothyroxine. Administer levothyroxine sodium tablets at least 4 hours apart from these agents. Orlistat Monitor patients treated concomitantly with orlistat and levothyroxine sodium for changes in thyroid function. Bile Acid Sequestrants (e.g., colesevelam, cholestyramine, colestipol) Ion Exchange Resins (e.g., Kayexalate) Bile acid sequestrants and ion exchange resins are known to decrease levothyroxine absorption. Administer levothyroxine sodium tablets at least 4 hours prior to these drugs or monitor TSH levels. Proton Pump Inhibitors Sucralfate Antacids (e.g., aluminum & magnesium hydroxides, simethicone) Gastric acidity is an essential requirement for adequate absorption of levothyroxine. Sucralfate, antacids and proton pump inhibitors may cause hypochlorhydria, affect intragastric pH, and reduce levothyroxine absorption. Monitor patients appropriately. Table 6.
 
 [2] Drug: levothyroxine. Section: drug interactions.
@@ -261,7 +382,17 @@ Can I take my thyroid tablet with calcium or iron?,True,False,You should take yo
 
 [5] Drug: levothyroxine. Section: boxed warning.
 WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS Thyroid hormones, including levothyroxine sodium, either alone or with other therapeutic agents, should not be used for the treatment of obesity or for weight loss. In euthyroid patients, doses within the range of daily hormonal requirements are ineffective for weight reduction. Larger doses may produce serious or even life-threatening manifestations of toxicity, particularly when given in association with sympathomimetic amines such as those used for their anorectic effects [see Adverse Reactions (6) , Drug Interactions (7.7) , and Overdosage (10) ]. WARNING: NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS See full prescribing information for complete boxed warning. Thyroid hormones, including levothyroxine sodium, should not be used for the treatment of obesity or for weight loss. Doses beyond the range of daily hormonal requirements may produce serious or even life-threatening manifestations of toxicity (6 , 10) .",
-Is Prilosec linked to low magnesium?,True,False,"Hypomagnesemia, or low magnesium, has been reported rarely in patients treated with omeprazole for at least three months, in most cases after a year of therapy [2].","[1] Drug: omeprazole. Section: use in specific populations.
+Is Prilosec linked to low magnesium?,True,False,"Hypomagnesemia, or low magnesium, has been reported rarely in patients treated with omeprazole for at least three months, in most cases after a year of therapy [2]. Serious adverse events include tetany, arrhythmias, and seizures. If hypomagnesemia is refractory to treatment, consider discontinuing the PPI [2].
+
+Common side effects:
+Hypomagnesemia: 0.3% (placebo 0.2%) [2]
+Tetany: 0.1% (placebo 0.1%) [2]
+Arrhythmias: 0.1% (placebo 0.1%) [2]
+Seizures: 0.1% (placebo 0.1%) [2]
+
+Serious warnings:
+- Hypomagnesemia: report to a doctor if symptoms of tetany, arrhythmias, or seizures occur.
+- Consider monitoring magnesium levels prior to initiation of omeprazole treatment and periodically in patients with a preexisting risk of hypocalcemia.","[1] Drug: omeprazole. Section: use in specific populations.
 A 28-day toxicity study with a 14-day recovery phase was conducted in juvenile rats with esomeprazole magnesium at doses of 70 to 280 mg/kg/day (about 17 to 68 times a daily oral human dose of 40 mg esomeprazole or 40 mg omeprazole on a body surface area basis). An increase in the number of deaths at the high dose of 280 mg/kg/day was observed when juvenile rats were administered esomeprazole magnesium from postnatal day 7 through postnatal day 35. In addition, doses equal to or greater than 140 mg/kg/day (about 34 times a daily oral human dose of 40 mg esomeprazole or 40 mg omeprazole on a body surface area basis), produced treatment-related decreases in body weight (approximately 14%) and body weight gain, decreases in femur weight and femur length, and affected overall growth. Comparable findings described above have also been observed in this study with another esomeprazole salt, esomeprazole strontium, at equimolar doses of esomeprazole.
 
 [2] Drug: omeprazole. Section: warnings and cautions.

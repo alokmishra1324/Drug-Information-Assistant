@@ -2,6 +2,9 @@ from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
 from answer import answer
+from pathlib import Path
+
+from fastapi.responses import FileResponse
 
 app = FastAPI(title="Drug Information Assistant")
 
@@ -9,6 +12,9 @@ app = FastAPI(title="Drug Information Assistant")
 class Question(BaseModel):
     question: str = Field(min_length=3, max_length=500)
 
+@app.get("/")
+def home():
+    return FileResponse(Path(__file__).parent / "index.html")
 
 @app.get("/health")
 def health():
