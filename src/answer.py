@@ -1,6 +1,6 @@
 import ollama
 
-from search import prepare, search
+from search import chunks as all_chunks, prepare, search
 
 # MODEL = "llama3.2:3b"
 MODEL = "llama3.1:8b"
@@ -15,12 +15,16 @@ Rules:
 - Sources use medical terms. Match everyday words to them, for example "swelling" means "edema".
 - If the sources do not answer the question, reply exactly: {REFUSAL}
 - Use short, simple sentences.
-- Never answer with only Yes or No. State in a full sentence what the source says."""
+- Never answer with only Yes or No. State in a full sentence what the source says.
+- For side effects, list the most common first. Say which dose group a percentage is from, and give the placebo figure."""
 
 
 def answer(question):
     question, _ = prepare(question)
     chunks = [c for _, c in search(question, k=5, mode="rerank")]
+    table_drugs = {c["drug"] for c in chunks if "-table-" in c["id"]}
+    chunks += [c for c in all_chunks
+               if "-table-" in c["id"] and c["drug"] in table_drugs and c not in chunks]
     sources = "\n\n".join(f"[{n}] {c['text']}" for n, c in enumerate(chunks, start=1))
     response = ollama.chat(
         model=MODEL,

@@ -1,10 +1,32 @@
 import json
 import re
 from pathlib import Path
+from bs4 import BeautifulSoup
 
 MAX_WORDS = 220
 OVERLAP_SENTENCES = 1
 
+ROWS_PER_CHUNK = 7
+NUMBER_RUN = r"(?:\b\d+(?:\.\d+)?\s+){3,}\d+(?:\.\d+)?"  # 4 or more numbers in a row
+
+
+def table_rows(html):
+    """Turn each row of a side-effect table into a sentence with column names."""
+    header, sentences = None, []
+    for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
+        cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
+        if header is None:
+            if len(cells) > 2 and any("placebo" in c.lower() for c in cells):
+                header = cells
+            continue
+        if len(cells) == len(header) and any(re.search(r"\d", c) for c in cells[1:]):
+            values = []
+            for name, value in zip(header[1:], cells[1:]):
+                unit = "%" if "%" in name and value[-1:].isdigit() else ""
+                name = re.sub(r"%|\(\s*\)|\(?[Nn]\s*=\s*[\d,]+\)?", "", name).strip()
+                values.append(f"{name} {value}{unit}")
+            sentences.append(f"{cells[0]}: {', '.join(values)}.")
+    return sentences
 
 def split_subsections(text):
     """Split at subsection headings such as '2.3 Initial and Maintenance Dosing'."""
@@ -43,7 +65,21 @@ def split_long(text):
 records = json.loads(Path("data/labels.json").read_text(encoding="utf-8"))
 chunks = []
 for record in records:
+    rows = [r for html in record.get("tables", []) for r in table_rows(html)]
+    print(f"{record['drug']}: {len(rows)} table rows")
+    for i in range(0, len(rows), ROWS_PER_CHUNK):
+        chunks.append({
+            "id": f"{record['drug']}-adverse_reactions-table-{i // ROWS_PER_CHUNK + 1}",
+            "drug": record["drug"],
+            "section": "adverse_reactions",
+            "text": f"Drug: {record['drug']}. Section: adverse reactions.\n"
+                    "Side effects, percent of patients in each group:\n"
+                    + " ".join(rows[i:i + ROWS_PER_CHUNK]),
+        })
+
     for section, text in record["sections"].items():
+        if section == "adverse_reactions" and rows:
+            text = re.sub(NUMBER_RUN, "", text)  # remove the garbled numbers
         count = 0
         for part in split_subsections(text):
             if len(part.split()) < 5:  # a heading with nothing under it

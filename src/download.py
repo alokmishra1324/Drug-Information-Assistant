@@ -56,7 +56,8 @@ def main():
             print(f"{drug}: no match")
             continue
         sections = {s: "\n".join(label[s]) for s in SECTIONS if s in label}
-        records.append({"drug": drug, "set_id": label["set_id"], "sections": sections})
+        records.append({"drug": drug, "set_id": label["set_id"], "sections": sections,
+                    "tables": label.get("adverse_reactions_table", [])})
         print(f"{drug}: {len(sections)} sections, {sum(map(len, sections.values()))} characters")
         time.sleep(0.5)  # be polite to the free API
 
