@@ -34,11 +34,14 @@ def prepare(question):
     for brand, generic in BRANDS.items():
         if brand in words and generic not in tokenize(question):
             question += f" ({generic})"
+    swelling = r"swollen (ankle|feet|foot|leg)|(ankle|feet|foot|leg)s? (is |are )?swell"
     if re.search(r"blood[- ]thinner", question, re.I) and "anticoagulant" not in question.lower():
         if DRUGS & set(tokenize(question)):  # another drug is named too
             question += " (anticoagulants such as warfarin)"
         else:
-            question += " (anticoagulants)"        
+            question += " (anticoagulants)"  
+    if re.search(swelling, question, re.I) and "edema" not in question.lower():
+        question += " (peripheral edema)"      
     return question, DRUGS & set(tokenize(question))
 
 def search(question, k=5, mode="dense"):

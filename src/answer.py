@@ -2,7 +2,8 @@ import ollama
 
 from search import prepare, search
 
-MODEL = "llama3.2:3b"
+# MODEL = "llama3.2:3b"
+MODEL = "llama3.1:8b"
 REFUSAL = "I can't answer that from the drug labels I have."
 
 SYSTEM = f"""You answer questions about medicines using ONLY the numbered sources.
@@ -13,7 +14,8 @@ Rules:
 - Do not start with Yes or No unless a source clearly says it.
 - Sources use medical terms. Match everyday words to them, for example "swelling" means "edema".
 - If the sources do not answer the question, reply exactly: {REFUSAL}
-- Use short, simple sentences."""
+- Use short, simple sentences.
+- Never answer with only Yes or No. State in a full sentence what the source says."""
 
 
 def answer(question):
