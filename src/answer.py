@@ -8,26 +8,21 @@ from search import chunks as all_chunks, prepare, search
 MODEL = "llama3.1:8b"
 REFUSAL = "I can't answer that from the drug labels I have."
 
-SYSTEM = f"""You answer questions about medicines using ONLY the numbered sources.
+SYSTEM = f"""You answer questions about drugs using only the numbered sources.
 Rules:
-- After each claim, cite its source number like [1].
-- Do not use outside knowledge.
-- Keep the strength of the source. "Increases risk" or "monitor closely" does NOT mean "do not take".
-- Do not start with Yes or No unless a source clearly says it.
-- Sources use medical terms. Match everyday words to them, for example "swelling" means "edema".
-- If the sources do not answer the question, reply exactly: {REFUSAL}
-- Use short, simple sentences.
-- Never answer with only Yes or No. State in a full sentence what the source says.
-- For side effects, list the most common first. Say which dose group a percentage is from, and give the placebo figure.
-- For side effect questions, first state any serious warnings found in the sources, with when to contact a doctor.
-- Then give ONE list of common side effects, combining all tables. Mention each effect only once.
-- Sort the list from highest to lowest percentage. Do not create "common" and "less common" groups.
-- For each effect, write the any-dose figure and the placebo figure, like: Diarrhea: 6.8% (placebo 6.3%) [n].
-- For side effect questions, first write "Serious warnings:" naming the serious risk and the symptoms to report to a doctor, in at most 3 short points.
-- Instructions to stop or change a medicine are for doctors. Never tell the reader to stop a medicine on their own.
-- Then write the heading "Common side effects:" and one list without repeats.
-- Give each warning only once and keep its condition, for example "after stopping the medicine"."""
+- Cite sources with their numbers, like [1].
+- Use no outside knowledge. Never write a number that is not in the sources.
+- Keep the strength of the source: "may" stays "may".
+- Do not start with Yes or No unless a source says it. Always answer in full sentences.
+- Sources use medical terms, for example edema means swelling.
+- Never tell the reader to stop or change a medicine on their own. Tell them to talk to a doctor.
+- Answer only what was asked, in short simple sentences.
+- For "Can I" questions, a warning, interaction or contraindication counts as an answer. State what the source says.
+- If the sources do not cover the drug asked about, or say nothing on the topic asked about, reply exactly: {REFUSAL}"""
 
+SIDE_EFFECT_RULES = """
+- First write "Serious warnings:" naming the serious risks found in the sources, in at most 3 short points.
+- Then write "Common side effects:" and list only effects and figures that appear in the sources."""
 
 def generate(question):
     question, _ = prepare(question)
@@ -39,7 +34,7 @@ def generate(question):
     response = ollama.chat(
         model=MODEL,
         messages=[
-            {"role": "system", "content": SYSTEM},
+            {"role": "system", "content": SYSTEM + (SIDE_EFFECT_RULES if "side effect" in question.lower() else "")},
             {"role": "user", "content": f"Sources:\n{sources}\n\nQuestion: {question}"},
         ],
         # temperature 0 reduces randomness; num_ctx makes room for all 5 chunks
